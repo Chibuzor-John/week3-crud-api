@@ -1,0 +1,22 @@
+{
+  "name": "week3-crud-api",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Chibuzor-John/week3-crud-api.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Chibuzor-John/week3-crud-api/issues"
+  },
+  "homepage": "https://github.com/Chibuzor-John/week3-crud-api#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
